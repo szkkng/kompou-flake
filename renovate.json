@@ -20,6 +20,13 @@
   ],
   "packageRules": [
     {
+      "matchDepNames": ["cocotone/kompou"],
+      "matchUpdateTypes": ["major", "minor", "patch"],
+      "automerge": true,
+      "automergeStrategy": "rebase",
+      "platformAutomerge": false
+    },
+    {
       "matchPackageNames": ["github/gh-actions-lock"],
       "overrideDatasource": "github-tags",
       "versioning": "regex:^verify/v(?<major>\\d+)\\.(?<minor>\\d+)\\.(?<patch>\\d+)$"
